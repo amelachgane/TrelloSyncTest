@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "d3e92ecd3d49a01f",
+    "type": "split",
+    "children": [
+      {
+        "id": "00a2743f22863e43",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e9f5ede50af35daa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Periodic/Daily/2026-06-27.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-06-27"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f2b196dbda9ec1cd",
+    "type": "split",
+    "children": [
+      {
+        "id": "d85a489f5e36bae1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de66f73c5f9c752c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "74982dc26e149197",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1f8be67301c07ebc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "a70ceb8fff507c0f",
+    "type": "split",
+    "children": [
+      {
+        "id": "1cbf1f456fb57a8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a299d26edd2f2132",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "TrelloSyncTest/Periodic/Daily/2026-06-27.md.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2026-06-27.md"
+            }
+          },
+          {
+            "id": "ae484da740e6c1ae",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "TrelloSyncTest/Periodic/Daily/2026-06-27.md.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2026-06-27.md"
+            }
+          },
+          {
+            "id": "8a9ead7c3a9c2ea2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7175129fa11204d4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "50cbcc3786555603",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "TrelloSyncTest/Periodic/Daily/2026-06-27.md.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2026-06-27.md"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false,
+      "trello-sync:Hello": false,
+      "trello-sync:Sync Trello": false
+    }
+  },
+  "active": "e9f5ede50af35daa",
+  "lastOpenFiles": [
+    "Templates/Daily.md",
+    "Periodic/Daily/2026-06-27.md",
+    "Periodic/Daily/2026-06-27.md.md",
+    "Data/trello-assigned.json",
+    "TrelloSyncTest",
+    "Data/trello-assigned.json.md",
+    "test.md",
+    "TrelloSyncTest/test.md",
+    "Templates/Daily.md.md",
+    "Templates",
+    "Periodic/Daily",
+    "Periodic",
+    "Data",
+    "TrelloSyncTest/Periodic/Daily/2026-06-27.md.md",
+    "TrelloSyncTest/Data/trello-assigned.json.md",
+    "Welcome.md",
+    "TrelloSyncTest/Templates/Daily.md.md",
+    "TrelloSyncTest/Data",
+    "TrelloSyncTest/Periodic/Daily",
+    "TrelloSyncTest/Periodic",
+    "TrelloSyncTest/Templates"
+  ]
+}
